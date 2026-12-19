@@ -1,0 +1,17 @@
+公共主页（推荐）：https://ghbqu.github.io/shanyao-hongshu-shorts/
+GitHub 仓库：https://github.com/GHBQU/shanyao-hongshu-shorts
+GitHub Release：https://github.com/GHBQU/shanyao-hongshu-shorts/releases/tag/v1.0
+
+直接下载（GitHub Pages）：
+  假如世界上没了山药_会怎样.mp4
+    https://ghbqu.github.io/shanyao-hongshu-shorts/yam.mp4
+  假如世界上没了红薯_会怎样.mp4
+    https://ghbqu.github.io/shanyao-hongshu-shorts/sweetpotato.mp4
+
+jsDelivr CDN 加速：
+  https://cdn.jsdelivr.net/gh/GHBQU/shanyao-hongshu-shorts@main/yam.mp4
+  https://cdn.jsdelivr.net/gh/GHBQU/shanyao-hongshu-shorts@main/sweetpotato.mp4
+
+GitHub Release 直链：
+  https://github.com/GHBQU/shanyao-hongshu-shorts/releases/download/v1.0/yam.mp4
+  https://github.com/GHBQU/shanyao-hongshu-shorts/releases/download/v1.0/sweetpotato.mp4

@@ -1,5 +1,7 @@
 # 假如世界上没了山药 / 红薯 · 超现实科普短片（2D 版）
 
+**公共主页：** https://ghbqu.github.io/shanyao-hongshu-shorts/　｜　**GitHub 仓库：** https://github.com/GHBQU/shanyao-hongshu-shorts
+
 参考 B 站「假如你的体温每天升高 1%，会怎样？」的扁平科普动画风格制作的两条 2D 动画短片。
 
 ## 文件
